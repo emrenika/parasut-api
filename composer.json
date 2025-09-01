@@ -1,0 +1,27 @@
+{
+    "name": "emrenika/parasut-api",
+    "description": "Paraşüt API V4 için PHP Kütüphanesi",
+    "type": "library",
+    "require": {
+        "php": ">=7.4",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Adanet\\ParasutAPI\\": "src/"
+        }
+    },
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Emre AKIN",
+            "email": "your.email@example.com"
+        }
+    ],
+    "keywords": ["parasut", "api", "php", "oauth2"],
+    "homepage": "https://github.com/adanet/parasut-api",
+    "support": {
+        "issues": "https://github.com/adanet/parasut-api/issues",
+        "source": "https://github.com/adanet/parasut-api"
+    }
+}
